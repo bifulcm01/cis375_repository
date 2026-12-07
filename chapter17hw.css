@@ -13,7 +13,7 @@ body {
 /* Header */
 header {
     background-color: #242424;
-    color: white;
+    color: Orange;
     text-align: center;
     padding: 2rem;
 }
@@ -27,7 +27,7 @@ nav {
     justify-content: center;
     flex-wrap: wrap;
     gap: 2rem;
-    background-color: #b84008;
+    background-color: purple;
     padding: 1rem;
 }
 nav a {
@@ -48,7 +48,7 @@ section {
     margin-bottom: 2rem;
 }
 h2, h3 {
-    color: #b84008;
+    color: Black;
 }
 /* Hero section */
 .hero {
