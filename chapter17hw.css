@@ -63,12 +63,13 @@ h2, h3 {
 }
 /* Technology cards */
 .card {
-    background-color: white;
+    background-color: Orange;
     padding: 1.5rem;
     border: 1px solid #ccc;
     border-radius: 10px;
     box-shadow: 0 3px 6px #0002;
     transition: transform 0.3s;
+    color: White;
 }
 .card:hover {
     transform: translateY(-5px);
