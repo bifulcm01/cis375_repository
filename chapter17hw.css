@@ -80,7 +80,7 @@ h2, h3 {
     border-radius: 10px;
     box-shadow: 0 3px 6px #0002;
     transition: transform 0.3s;
-    color: White;
+    color: Black;
 }
 .card:hover {
     transform: translateY(-5px);
@@ -124,13 +124,13 @@ a:focus-visible {
 }
 /* Footer */
 footer {
-    background-color: #242424;
-    color: white;
+    background-color: Purple;
+    color: Black;
     text-align: center;
     padding: 1rem;
 }
 footer a {
-    color: white;
+    color: Black;
 }
 /* Responsive design */
 @media (max-width: 700px) {
