@@ -27,7 +27,7 @@ header {
 
 .map {
     width: 100%;          /* Scales down smoothly on small mobile screens */
-    max-width: 500px;     /* Caps the maximum size on desktop (adjust this number as needed) */
+    max-width: 850px;     /* Caps the maximum size on desktop (adjust this number as needed) */
     height: auto;         
     display: block;       
     margin: 1rem auto;    
