@@ -20,7 +20,7 @@ header {
 
 .full-screen-img {
     width: 100vw;
-    height: 100vh;
+    height: 75vh;
     object-fit: cover;
     display: block;
 }
