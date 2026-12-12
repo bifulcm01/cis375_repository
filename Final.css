@@ -62,6 +62,7 @@ main {
     max-width: 1100px;
     margin: auto;
     padding: 1.5rem;
+    color: white;
 }
 section {
     margin-bottom: 2rem;
@@ -78,25 +79,7 @@ h2, h3 {
     box-shadow: 0 3px 6px #0002;
     color: white;
 }
-/* CSS Grid */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-}
-/* Technology cards */
-.card {
-    background-color: Orange;
-    padding: 1.5rem;
-    border: 1px solid #ccc;
-    border-radius: 10px;
-    box-shadow: 0 3px 6px #0002;
-    transition: transform 0.3s;
-    color: Black;
-}
-.card:hover {
-    transform: translateY(-5px);
-}
+
 /* Resources section */
 .resources {
     background-color: #ffe8d5;
