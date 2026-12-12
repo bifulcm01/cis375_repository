@@ -6,8 +6,9 @@
 /* General page styles */
 body {
     margin: 0;
-    font: 1rem/1.6 Arial, sans-serif;
+    font: 1.25rem/1.6 "Times New Roman", Times, serif;
     background-color: black;
+    color: orange;
     
 }
 /* Header */
