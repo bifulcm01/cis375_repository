@@ -23,8 +23,8 @@ p {
 }
 
 .full-screen-img {
-  width: 1000vw;       /* 100% of the viewport width */
-  height: 100vh;      /* 100% of the viewport height */
+  width: 1000px;       /* 100% of the viewport width */
+  height: 100px;      /* 100% of the viewport height */
   object-fit: cover;  /* Crops edges slightly so the image doesn't look squished */
   display: block;     /* Removes tiny gap underneath inline images */
 }
