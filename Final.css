@@ -1,16 +1,18 @@
-/* final.css/
+/* final.css */
+
 /* Universal selector */
 * {
     box-sizing: border-box;
 }
+
 /* General page styles */
 body {
     margin: 0;
     font: 1.25rem/1.6 "Times New Roman", Times, serif;
     background-color: black;
     color: orange;
-    
 }
+
 /* Header */
 header {
     background-color: #242424;
@@ -19,6 +21,15 @@ header {
     padding: 1.25rem;
 }
 
+header h1 {
+    margin: 0;
+}
+
+header p { 
+    color: White;
+}
+
+/* Images */
 .full-screen-img {
     width: 100vw;
     height: 100vh;
@@ -27,27 +38,15 @@ header {
 }
 
 .map {
-    width: 100%;          /* Scales down smoothly on small mobile screens */
-    max-width: 850px;     /* Caps the maximum size on desktop (adjust this number as needed) */
-    height: auto;         
-    display: block;       
-    margin: 1rem auto;    
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
     border-radius: 10px;
 }
 
-
-
-
-
-
-header h1 {
-    margin: 0;
-}
-header p { 
-    color: White;
-}
 /* Flexbox navigation */
-
 nav {
     display: flex;
     justify-content: center;
@@ -56,14 +55,17 @@ nav {
     background-color: purple;
     padding: 1rem;
 }
+
 nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
 }
+
 nav a:hover {
     text-decoration: underline;
 }
+
 /* Main content */
 main {
     max-width: 1100px;
@@ -71,12 +73,15 @@ main {
     padding: 1.5rem;
     color: white;
 }
+
 section {
     margin-bottom: 2rem;
 }
+
 h2, h3 {
     color: Purple;
 }
+
 /* Hero section */
 .hero {
     text-align: center;
@@ -87,7 +92,7 @@ h2, h3 {
     color: orange;
 }
 
-/* Resources section */
+/* Resources & Tickets section */
 .resources {
     background-color: #ffe8d5;
     padding: 2rem;
@@ -95,6 +100,7 @@ h2, h3 {
     border-radius: 10px;
     color: Black;
 }
+
 /* Button styling */
 .button {
     display: inline-block;
@@ -105,18 +111,23 @@ h2, h3 {
     text-decoration: none;
     transition: background-color 0.3s;
 }
+
 .button:hover {
     background-color: #242424;
+    color: white;
 }
+
 /* Accessibility */
 a:focus-visible {
     outline: 3px solid #0066cc;
     outline-offset: 4px;
 }
+
 .skip {
     position: absolute;
     left: -9999px;
 }
+
 .skip:focus {
     left: 1rem;
     top: 1rem;
@@ -125,6 +136,7 @@ a:focus-visible {
     padding: 10px;
     z-index: 10;
 }
+
 /* Footer */
 footer {
     background-color: Purple;
@@ -132,14 +144,13 @@ footer {
     text-align: center;
     padding: 1rem;
 }
+
 footer a {
     color: Black;
 }
+
 /* Responsive design */
 @media (max-width: 700px) {
-    .cards {
-        grid-template-columns: 1fr;
-    }
     nav {
         flex-direction: column;
         align-items: center;
@@ -150,12 +161,10 @@ footer a {
         font-size: 1.5rem;
     }
 }
+
 /* Reduced motion accessibility */
 @media (prefers-reduced-motion: reduce) {
-    .card, .button {
+    .button {
         transition: none;
-    }
-    .card:hover {
-        transform: none;
     }
 }
