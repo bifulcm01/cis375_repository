@@ -25,7 +25,14 @@ header {
     display: block;
 }
 
-
+.map {
+    width: 100%;          /* Scales down smoothly on small mobile screens */
+    max-width: 500px;     /* Caps the maximum size on desktop (adjust this number as needed) */
+    height: auto;         /* Keeps the original image proportions */
+    display: block;       /* Allows margin: auto to center it */
+    margin: 1rem auto;    /* Centers the map horizontally with spacing above/below */
+    border-radius: 10px;
+}
 
 
 
