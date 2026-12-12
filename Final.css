@@ -1,4 +1,4 @@
-/* Final.css/
+/* final.css/
 /* Universal selector */
 * {
     box-sizing: border-box;
@@ -22,7 +22,12 @@ p {
     color: Black;
 }
 
-
+.full-screen-img {
+  width: 1000vw;       /* 100% of the viewport width */
+  height: 100vh;      /* 100% of the viewport height */
+  object-fit: cover;  /* Crops edges slightly so the image doesn't look squished */
+  display: block;     /* Removes tiny gap underneath inline images */
+}
 
 
 
@@ -67,7 +72,11 @@ h2, h3 {
 /* Hero section */
 .hero {
     text-align: center;
-    padding: 1rem;
+    padding: 1.5rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px #0002;
+    color: white;
 }
 /* CSS Grid */
 .cards {
