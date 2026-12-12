@@ -49,9 +49,12 @@ header p {
 /* Flexbox navigation */
 nav {
     display: flex;
+    position: sticky;
+    top: 0;
     justify-content: center;
     flex-wrap: wrap;
     gap: 2rem;
+    z-index: 1000;
     background-color: purple;
     padding: 1rem;
 }
