@@ -30,7 +30,21 @@
         <h2>Tickets</h2>
         <p>We have 48 seats available for reservation. Reserve yours today!</p>
 
+<form class="ticket-form" action="#confirmation" method="get">
 
+                <label for="date">Preferred Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="quantity">Number of Tickets:</label>
+                <input type="number" id="quantity" name="quantity" min="0" max="100" required>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+
+                <label for="email">Email for E-Tickets:</label>
+                <input type="email" id="email" name="email" required>
+
+               
     </section>
 </main>
 </body>
